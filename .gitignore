@@ -1,0 +1,13 @@
+# Compiled programs
+ds_ferries
+ferries
+ds_ferries.exe
+main
+*.o
+*.out
+
+# macOS
+.DS_Store
+
+# Editor settings
+.vscode/
